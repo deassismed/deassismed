@@ -6,10 +6,10 @@ Bem-vindo ao meu GitHub. Aqui organizo projetos relacionados a ensino médico, a
 
 ## Repositórios principais
 
-### Projetos em saúde digital
+### Projetos em educação em medicina
 
-- [Nome do repositório 1](https://github.com/meddeassis/nome-do-repositorio-1)  
-  Breve descrição do projeto.
+- [Nome do repositório 1](https://deassismed.github.io/QuestMED/)  
+  Questão diárias sobre medicina.
 
 - [Nome do repositório 2](https://github.com/meddeassis/nome-do-repositorio-2)  
   Breve descrição do projeto.
